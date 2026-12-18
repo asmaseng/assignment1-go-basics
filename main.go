@@ -6,6 +6,7 @@ import (
 	"os"
 
 	"assignment1-go-basics/library"
+	"assignment1-go-basics/shapes"
 )
 
 func main() {
@@ -28,7 +29,7 @@ func main() {
 		case "1":
 			library.Run(scanner)
 		case "2":
-			fmt.Println("Shapes - coming soon")
+			shapes.Run()
 		case "3":
 			fmt.Println("Company - coming soon")
 		case "4":
