@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"os"
 
-	"assignment1-go-basics/bank"
-	"assignment1-go-basics/company"
-	"assignment1-go-basics/library"
-	"assignment1-go-basics/shapes"
+	"github.com/asmaseng/assignment1-go-basics/bank"
+	"github.com/asmaseng/assignment1-go-basics/company"
+	"github.com/asmaseng/assignment1-go-basics/library"
+	"github.com/asmaseng/assignment1-go-basics/shapes"
 )
 
 func main() {
