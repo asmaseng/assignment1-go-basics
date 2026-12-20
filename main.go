@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 
+	"assignment1-go-basics/bank"
 	"assignment1-go-basics/company"
 	"assignment1-go-basics/library"
 	"assignment1-go-basics/shapes"
@@ -34,7 +35,7 @@ func main() {
 		case "3":
 			company.Run()
 		case "4":
-			fmt.Println("Bank - coming soon")
+			bank.Run()
 		case "0":
 			fmt.Println("Goodbye!")
 			return
